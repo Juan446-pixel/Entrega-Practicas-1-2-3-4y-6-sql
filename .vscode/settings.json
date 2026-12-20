@@ -11,6 +11,18 @@
             "driver": "SQLite",
             "name": "moviebig",
             "database": "C:/Users/LENOVO/Desktop/sql/practica_2.pptx/data/moviebig.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "crash",
+            "database": "C:\\Users\\LENOVO\\Desktop\\crash.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "world",
+            "database": "C:/Users/LENOVO/Desktop/sql/practica_6.pptx/data/world.db"
         }
     ],
     "sqltools.useNodeRuntime": true,
